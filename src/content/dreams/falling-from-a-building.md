@@ -13,6 +13,7 @@ faq:
   - question: "What does it mean if I jump instead of falling by accident?"
     answer: "Jumping on purpose usually points to wanting to escape a situation that feels unbearable. It often reflects exhaustion with a pressure you feel you cannot change from the inside."
 pubDate: 2026-10-11
+updatedDate: 2026-11-28
 draft: false
 source: "manual"
 edited: true

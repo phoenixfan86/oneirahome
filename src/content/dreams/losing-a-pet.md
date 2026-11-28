@@ -15,7 +15,7 @@ faq:
   - question: "Should I worry if I keep dreaming about a lost pet?"
     answer: "Recurring dreams about losing a pet are common and usually reflect an ongoing feeling rather than a warning. If they cause distress or affect your sleep, talking with someone you trust or a qualified professional can help."
 pubDate: 2026-10-06
-updatedDate: 2026-10-25
+updatedDate: 2026-11-28
 draft: false
 source: "manual"
 edited: true
