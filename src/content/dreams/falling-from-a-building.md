@@ -1,7 +1,7 @@
 ---
-title: "Falling From a Building in a Dream: Meaning & Causes"
+title: "Dream of Falling From a Building? Meaning and Causes"
 symbol: "falling from a building"
-description: "Dreaming of falling from a building? Learn what it may mean, why you often wake up before hitting the ground, and how falling dreams link to stress and control."
+description: "Dreamed you fell off a building? Learn why you wake just before the ground, what height may symbolize, and find your scenario in the full guide."
 img: "/img/dreams-about-falling-from-a-building.webp"
 category: "events"
 tags: ["falling", "loss-of-control", "anxiety", "imposter-syndrome", "career-pressure"]
