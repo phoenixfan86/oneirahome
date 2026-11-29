@@ -20,7 +20,7 @@ edited: true
 qcIssues: []
 ---
 
-Few dreams jolt you awake quite like being buried alive in a dream. It is one of the most physically intense nightmares you can experience: the crushing weight, the struggle to breathe and the terrifying feeling of being unable to move. The shock can linger long after you wake up, but the dream may point to something deeper than fear itself. It often reflects situations in waking life where you feel trapped, overwhelmed or unable to escape circumstances that are weighing heavily on you.
+Few dreams jolt you awake quite like being buried alive in a dream. It is one of the most physically intense [nightmares](/dream/nightmare/) you can experience: the crushing weight, the struggle to breathe and the terrifying feeling of being unable to move. The shock can linger long after you wake up, but the dream may point to something deeper than fear itself. It often reflects situations in waking life where you feel trapped, overwhelmed or unable to escape circumstances that are weighing heavily on you.
 
 ## General Meaning of Being Buried Alive in a Dream
 
@@ -66,7 +66,7 @@ If the "can't move, can't breathe" feeling followed you out of the dream and int
 
 From a psychological angle, subterranean entrapment represents severe emotional suppression or the sensation of being swallowed by the unconscious mind. It highlights an urgent need to release repressions and re-establish agency over your life direction.
 
-Depth psychology interprets the earth as the realm of the unconscious. Being trapped beneath it implies that buried emotions-such as long-held anger, grief, or denied desires-are overwhelming your conscious mind. When you suppress fundamental feelings for too long, they can manifest as stifling subterranean pressure in your night visions.
+Depth psychology interprets the earth as the realm of the unconscious. [Being trapped](/dream/being-trapped/) beneath it implies that buried emotions-such as long-held anger, grief, or denied desires-are overwhelming your conscious mind. When you suppress fundamental feelings for too long, they can manifest as stifling subterranean pressure in your night visions.
 
 Additionally, this symbol strongly correlates with feelings of helpless immobility experienced during waking anxiety disorders. It serves as a stark message from your subconscious that your current lifestyle or coping mechanisms are no longer sustainable and require prompt adjustment.
 
