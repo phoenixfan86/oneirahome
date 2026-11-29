@@ -56,7 +56,7 @@ The key question is who is doing the pushing. Naming that person, or that pressu
 
 ## Falling From a Skyscraper or From a Home
 
-The building's height changes the feeling. Falling from a skyscraper often reflects worries about status, visibility, or how far you have to fall if something goes wrong at work. Falling from a house or a low apartment building points closer to home: family, money, the everyday ground you stand on. Both can be about the same fear, but the building you fall from tells you which part of life feels most exposed.
+The building's height changes the feeling. Falling from a skyscraper often reflects worries about status, visibility, or how far you have to fall if something goes wrong at work. Falling from a [house](/dream/house/) or a low apartment building points closer to home: family, [money](/dream/money/), the everyday ground you stand on. Both can be about the same fear, but the building you fall from tells you which part of life feels most exposed.
 
 ## Falling From a Balcony or Ledge
 

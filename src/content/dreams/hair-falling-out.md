@@ -66,7 +66,7 @@ Watching hair regrow in a dream is often read as a hopeful image. It can suggest
 
 ## Psychological Perspectives on Hair Loss Dreams
 
-Psychologically, hair in dreams is often linked to control and self-image. When a sense of control feels shaky, because of work pressure, money, or people who keep crossing your boundaries, the mind may express that helplessness in a physical way. Hair slipping through your fingers is a vivid image for that feeling.
+Psychologically, hair in dreams is often linked to control and self-image. When a sense of control feels shaky, because of work pressure, [money](/dream/money/), or people who keep crossing your boundaries, the mind may express that helplessness in a physical way. Hair slipping through your fingers is a vivid image for that feeling.
 
 Dream research suggests that dreams generally reflect what matters to a person in waking life, a pattern known as the continuity hypothesis (see the Sources). From that angle, hair-loss dreams are less about the hair and more about what it represents for you right now.
 

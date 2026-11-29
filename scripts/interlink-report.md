@@ -1,7 +1,7 @@
 # Internal Linking Suggestions
-Generated: 2026-11-20T20:05:29.283Z
+Generated: 2026-11-29T13:28:19.872Z
 
-58 suggestion(s) across 33 article(s). Nothing has been changed — apply these manually.
+61 suggestion(s) across 35 article(s). Nothing has been changed — apply these manually.
 
 ---
 
@@ -39,10 +39,27 @@ Generated: 2026-11-20T20:05:29.283Z
 
 ---
 
+## falling from a building  (`falling-from-a-building.md`)
+
+- Line 36: link **"house"** -> `/dream/house/`
+  > The building's height changes the feeling. Falling from a skyscraper often reflects worries about status, visibility, or how far you have to fall if something goes wrong at work. Falling from a house or a low apartment building points closer to home: family, money, the everyday ground you stand on. Both can be about the same fear, but the building you fall from tells you which part of life feels most exposed.
+
+- Line 36: link **"money"** -> `/dream/money/`
+  > The building's height changes the feeling. Falling from a skyscraper often reflects worries about status, visibility, or how far you have to fall if something goes wrong at work. Falling from a house or a low apartment building points closer to home: family, money, the everyday ground you stand on. Both can be about the same fear, but the building you fall from tells you which part of life feels most exposed.
+
+---
+
 ## giving birth  (`giving-birth.md`)
 
 - Line 4: link **"clock"** -> `/dream/clock/`
   > There's something undeniably intense about dreaming you're giving birth. You wake up feeling a little dazed, maybe a little sweaty, and definitely wondering what the hell that was about. But before you start Googling [pregnancy](/dream/pregnancy/) symptoms or wondering if your biological clock is screaming at you, take a breath.
+
+---
+
+## hair falling out  (`hair-falling-out.md`)
+
+- Line 46: link **"money"** -> `/dream/money/`
+  > Psychologically, hair in dreams is often linked to control and self-image. When a sense of control feels shaky, because of work pressure, money, or people who keep crossing your boundaries, the mind may express that helplessness in a physical way. Hair slipping through your fingers is a vivid image for that feeling.
 
 ---
 
@@ -62,7 +79,7 @@ Generated: 2026-11-20T20:05:29.283Z
 
 ## losing a pet  (`losing-a-pet.md`)
 
-- Line 32: link **"death"** -> `/dream/death/`
+- Line 33: link **"death"** -> `/dream/death/`
   > A pet that dies in a dream is one of the most painful versions, and it often connects to grief. If your animal has died in real life, the dream may be a way of revisiting that loss, especially if you have not yet had space to feel it. If the animal is alive, a dream about its death can reflect fear of losing something precious or a sense that a stage of life is ending. Many interpreters also note that these dreams can help process guilt or unfinished feelings about a goodbye.
 
 ---
