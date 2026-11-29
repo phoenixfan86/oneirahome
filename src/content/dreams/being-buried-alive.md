@@ -13,6 +13,7 @@ faq:
   - question: "How can I prevent having distressing dreams about entrapment?"
     answer: "Managing daily stress, setting clear personal boundaries, and addressing feelings of being overwhelmed in your waking life can significantly reduce distressing entrapment themes."
 pubDate: 2026-09-25
+updatedDate: 2026-11-29
 draft: false
 source: "manual"
 edited: true
