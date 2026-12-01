@@ -1,32 +1,61 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { pickRandom } from '../lib/pickRandom';
 
 interface Props {
   category: string;
   excludeSlug: string;
+  tags?: string[];
   count?: number;
 }
-const { category, excludeSlug, count = 3 } = Astro.props;
+const { category, excludeSlug, tags = [], count = 3 } = Astro.props;
 
-const sameCategory = await getCollection(
+const norm = (t: string) => t.trim().toLowerCase();
+const currentTags = new Set(tags.map(norm));
+
+const all = await getCollection(
   'dreams',
-  ({ data }: CollectionEntry<'dreams'>) => !data.draft && data.category === category
+  ({ data }: CollectionEntry<'dreams'>) => !data.draft
 );
 
-const related = pickRandom(sameCategory, count, excludeSlug);
+// Оцінка: спільні теги важливіші за категорію, категорія важливіша за дату.
+const related = all
+  .filter((entry) => entry.slug !== excludeSlug)
+  .map((entry) => ({
+    entry,
+    shared: entry.data.tags.filter((t) => currentTags.has(norm(t))).length,
+    sameCategory: entry.data.category === category ? 1 : 0,
+    date: entry.data.pubDate.valueOf(),
+  }))
+  .filter((s) => s.shared > 0 || s.sameCategory === 1)
+  .sort(
+    (a, b) =>
+      b.shared - a.shared ||
+      b.sameCategory - a.sameCategory ||
+      b.date - a.date
+  )
+  .slice(0, count)
+  .map((s) => s.entry);
 ---
 {related.length > 0 && (
   <section class="related-dreams">
     <div class="moon-divider">☾</div>
-    <h2>More {category} dreams</h2>
-    <ul class="dream-list">
+    <h2>Related dreams</h2>
+    <ul class="dream-list related">
       {related.map((entry) => (
         <li class="dream-item">
-          <a href={`/dream/${entry.slug}/`}>
+          <a href={`/dream/${entry.slug}/`} class="related-link">
+          {entry.data.img && (
+              <div class="dream-img">
+                <img
+                src={entry.data.img}
+                alt={entry.data.title}
+                width="140"
+                />
+              </div>
+            )}
             <h3>{entry.data.title}</h3>
           </a>
-          <p class="dream-excerpt">{entry.data.description}</p>
+          {/* <p class="dream-excerpt">{entry.data.description}</p> */}
         </li>
       ))}
     </ul>

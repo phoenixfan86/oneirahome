@@ -29,7 +29,7 @@ So the honest answer is that most people probably dream every night, but the amo
 
 Dream recall is measured by how often people remember their dreams, and researchers have shown that it differs greatly between individuals and also within the same person over time. Michael Schredl, a dream researcher, notes in his work that subjective recall does not always give a reliable estimate of how much a person actually dreams. A person who says they never dream may still have dreams that were not remembered.
 
-This matters because it changes the question. "Why don't I dream?" often becomes "Why don't I remember my dreams?" Those are different problems, and they have different answers.
+This matters because it changes the question. "Why don't I dream?" often becomes "Why don't I remember my dreams?" or "[Why some dreams fade](/guides/why-do-i-forget-my-dreams/)" Those are different problems, and they have different answers.
 
 ## What Affects How Much You Remember
 

@@ -183,7 +183,11 @@ schema={faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [articleSchem
       </section>
     )}
     
-    <RelatedDreams category={entry.data.category} excludeSlug={entry.slug} />
+    <RelatedDreams 
+    category={entry.data.category}
+    excludeSlug={entry.slug}
+    tags={entry.data.tags} 
+    />
     {(prevDream || nextDream) && (
   <nav class="dream-pager" aria-label="Category navigation">
     {prevDream ? (
