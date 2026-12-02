@@ -48,7 +48,7 @@ The top three in the US, as reported by the analysis, were:
 
 ## The Most Searched Dreams in the UK
 
-The UK list shares the top two with the US. Teeth falling out is first and snakes are second. The third place differs: the report notes hair-related dreams, not ex-partners. Check the exact query wording in the original report before quoting it.
+The UK dreams list shares the top two with the US. Teeth falling out is first and snakes are second. The third place differs: the report notes hair-related dreams, not ex-partners. Check the exact query wording in the original report before quoting it.
 
 Our [hair falling out](/dream/hair-falling-out/) article covers the common readings for that theme.
 

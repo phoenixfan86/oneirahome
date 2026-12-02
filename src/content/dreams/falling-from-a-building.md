@@ -15,7 +15,7 @@ faq:
   - question: "Can you die if you hit the ground in a dream?"
     answer: "No. There is no evidence that hitting the ground in a dream causes death. Most people wake just before impact or keep dreaming, and the impact is usually read as a symbol of a stop or a return to reality."
 pubDate: 2026-10-11
-updatedDate: 2026-11-28
+updatedDate: 2026-12-02
 draft: false
 source: "manual"
 edited: true
@@ -42,7 +42,7 @@ For many people, falling from a building connects to work. A high office, a skys
 
 This is closely related to imposter syndrome: the sense that your achievements might not be as solid as others assume, and that someone will eventually notice. The dream dramatizes that fear by putting the achievement at a great height and then removing the ground under it.
 
-## Jumping Off a Building vs. Falling by Accident
+## Jumping Off a Building Dream: How It Differs from Falling by Accident
 
 Falling by accident and deliberately jumping feel different in dreams, and interpreters tend to read them differently. An accidental fall often points to a loss of balance: too many commitments, a detail you overlooked, or a situation that slipped out of your hands.
 

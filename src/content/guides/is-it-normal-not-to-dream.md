@@ -1,6 +1,6 @@
 ---
 title: "Is It Normal Not to Dream? What Dream Research Says"
-description: "Feel like you never dream, or stopped dreaming? Learn what sleep research says about dreaming in every sleep stage, why some people recall so few dreams, and when to see a doctor."
+description: "Is it normal not to dream? Learn what sleep research says about dreaming in every sleep stage, why some people recall few dreams, and when to see a doctor."
 img: "/img/is-it-normal-not-to-dream.webp"
 tags: ["not-dreaming", "dream-recall", "sleep-stages", "REM-sleep", "dream-research"]
 faq:
@@ -11,13 +11,14 @@ faq:
   - question: "Can some people never dream?"
     answer: "Some people report very rare dream recall, and a small number describe almost no dreams. Clinical reports exist, but this is uncommon, and the research on it is limited."
 pubDate: 2026-11-16
+updatedDate: 2026-12-02
 draft: false
 source: "manual"
 edited: true
 qcIssues: []
 ---
 
-Many people wake up and feel they did not dream at all. Some worry that something is wrong. Others notice that they used to dream often and now rarely do. This guide explains what sleep research says about dreaming and recall, and where the line lies between a normal pattern and a sign to talk with a doctor.
+Many people wake up and feel they did not dream at all, which can lead to the question: is it normal not to dream? Some worry that something is wrong, while others notice that they used to remember dreams often but now rarely do. This guide explains what sleep research says about dreaming and dream recall, and where the line lies between a normal pattern and a reason to talk with a doctor.
 
 ## Do People Dream Every Night?
 
