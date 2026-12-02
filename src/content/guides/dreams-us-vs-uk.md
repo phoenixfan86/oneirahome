@@ -4,6 +4,7 @@ h1: "What Americans and Brits Dream About, According to Search Data"
 description: "The most searched dreams in the US and UK, compared. Teeth falling out tops both lists, but the third place tells a different story. What search data can and cannot tell us."
 tags: ["dreams-around-the-world", "teeth-falling-out", "snake-dream", "ex-dream", "search-data"]
 pubDate: 2026-10-22
+updatedDate: 2026-12-02
 draft: false
 source: "manual"
 edited: true
