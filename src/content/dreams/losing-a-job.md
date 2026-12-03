@@ -33,6 +33,7 @@ faq:
     These are reflective interpretations, not certain predictions."
   
 pubDate: 2026-08-27
+updatedDate: 2026-12-03
 draft: false
 source: "gemini-3.6-flash"
 edited: false
