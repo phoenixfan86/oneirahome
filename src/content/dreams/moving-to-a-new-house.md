@@ -4,7 +4,7 @@ symbol: "moving to a new house"
 description: "Dreaming about moving house or a new home? Learn what moving dreams may mean, from regretting the move to packing boxes, and what they may say about change in your life."
 category: "events"
 img: "/img/dreams-about-moving-to-a-new-house.webp"
-tags: ["life transitions", "personal growth", "identity", "change", "new home", "regret"]
+tags: ["life-transitions", "personal-growth", "identity", "change", "new-home", "regret"]
 faq:
   - question: "What does it mean to dream about moving to a new house?"
     answer: "Moving to a new house in a dream is often read as a sign of change: in your work, relationships, beliefs, or sense of self. The house can stand for your inner life, and the move for a shift in how you see yourself."
