@@ -5,7 +5,7 @@ symbol: "losing a job"
 description: "Dreaming about losing your job or being fired? Learn what job-loss dreams may mean, from feeling replaceable to needing a change, and how to read the emotion you woke up with."
 img: "/img/dreams-about-losing-a-job.webp"
 category: "events"
-tags: ["career", "anxiety", "security", "identity", "self-worth", "career change"]
+tags: ["career", "anxiety", "security", "identity", "self-worth", "career-change"]
 faq:
   - question: "What does it mean to dream about losing your job?"
     answer: "Dreaming about losing your job is rarely a prediction of actual unemployment. It more often reflects concerns about security, self-worth, or direction, and the fear that your standing could change without warning."
