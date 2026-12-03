@@ -13,6 +13,7 @@ faq:
   - question: "What does the basement of a house mean in a dream?"
     answer: "According to Carl Jung, the basement represents your subconscious mind. It is the place where unexamined fears, primal instincts, and buried memories reside."
 pubDate: 2026-08-26
+updatedDate: 2026-12-03
 draft: false
 source: "gemini-3.6-flash"
 edited: false
@@ -39,7 +40,7 @@ Because houses are packed with meaning, the details matter a lot. Here's how som
 
 ## What Psychologists Say About the House
 
-Carl Jung had a lot to say about house dreams. He saw them as architectural maps of the human psyche, with different levels representing different layers of awareness. The attic or roof? That's your intellect, your higher aspirations, your conscious mind reaching upward. The ground floor is daily life - social interactions, rational thinking, the version of you that shows up to meetings and runs errands. And the basement? That's where things get interesting. Basements and dark cellars stand for the subconscious - the place where buried memories, primal instincts, and unexamined fears hang out.
+Carl Jung had a lot to say about [house key dream](/dream/keys/). He saw them as architectural maps of the human psyche, with different levels representing different layers of awareness. The attic or roof? That's your intellect, your higher aspirations, your conscious mind reaching upward. The ground floor is daily life - social interactions, rational thinking, the version of you that shows up to meetings and runs errands. And the basement? That's where things get interesting. Basements and dark cellars stand for the subconscious - the place where buried memories, primal instincts, and unexamined fears hang out.
 
 If you can remember which level of the house took center stage in your dream, it can give you a pretty clear hint about whether your psyche is focused on outward achievements, everyday routines, or deep emotional work that's been waiting for your attention.
 
