@@ -260,6 +260,13 @@ declare module 'astro:content' {
   collection: "dreams";
   data: InferEntrySchema<"dreams">
 } & { render(): Render[".md"] };
+"burning-house.md": {
+	id: "burning-house.md";
+  slug: "burning-house";
+  body: string;
+  collection: "dreams";
+  data: InferEntrySchema<"dreams">
+} & { render(): Render[".md"] };
 "butterfly.md": {
 	id: "butterfly.md";
   slug: "butterfly";
@@ -767,6 +774,13 @@ declare module 'astro:content' {
 "school.md": {
 	id: "school.md";
   slug: "school";
+  body: string;
+  collection: "dreams";
+  data: InferEntrySchema<"dreams">
+} & { render(): Render[".md"] };
+"seeing-fire.md": {
+	id: "seeing-fire.md";
+  slug: "seeing-fire";
   body: string;
   collection: "dreams";
   data: InferEntrySchema<"dreams">

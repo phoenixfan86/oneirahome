@@ -157,14 +157,57 @@ const totalDreams = await getDreamCount();
           </a>
           <p class="site-tagline">Understand what your dreams are telling you</p>
         </div>
-        <nav>
+        <nav aria-label="Main">
+  <ul class="main-nav">
+    <li class="has-menu">
+      <a href="/">Dreams</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="dreams-menu">
+        <span class="sr-only">Open dream categories</span>▾
+      </button>
+      <div id="dreams-menu" class="submenu">
+        <div class="submenu-col">
+          <a href="/categories/animals/">Animals</a>
+          <a href="/dream/dog/">Dog</a>
+          <a href="/dream/cat/">Cat</a>
+          <a href="/dream/snake/">Snake</a>
+        </div>
+        <div class="submenu-col">
+          <a href="/categories/places/">Places</a>
+          <a href="/dream/house/">House</a>
+          <a href="/dream/burning-house/">Burning house</a>
+        </div>
+        <div class="submenu-col">
+          <a href="/categories/nature/">Nature</a>
+          <a href="/dream/fire/">Fire</a>
+          <a href="/dream/water/">Water</a>
+        </div>
+        <div class="submenu-col">
+          <a href="/categories/">All categories</a>
+        </div>
+      </div>
+    </li>
+    <li><a href="/guides/">Guides</a></li>
+    <li><a href="/journal/">Dream Journal</a></li>
+    <li><a href="/articles/">Top 5 Roundups</a></li>
+  </ul>
+</nav>
+<script is:inline>
+  document.querySelectorAll('.menu-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!open));
+      document.getElementById(btn.getAttribute('aria-controls'))?.classList.toggle('open', !open);
+    });
+  });
+</script>
+        <!-- <nav>
           <ul class="main-nav">
             <li><a href="/">Dreams</a></li>
             <li><a href="/guides/">Guides</a></li>
             <li><a href="/journal/">Dream Journal</a></li>
             <li><a href="/articles/">Top 5 Roundups</a></li>
           </ul>
-        </nav>
+        </nav> -->
         <div class="search">
           <span>Find your dream</span>
           <div id="search"></div>
