@@ -435,6 +435,13 @@ declare module 'astro:content' {
   collection: "dreams";
   data: InferEntrySchema<"dreams">
 } & { render(): Render[".md"] };
+"fire-spiritual-meaning.md": {
+	id: "fire-spiritual-meaning.md";
+  slug: "fire-spiritual-meaning";
+  body: string;
+  collection: "dreams";
+  data: InferEntrySchema<"dreams">
+} & { render(): Render[".md"] };
 "fire.md": {
 	id: "fire.md";
   slug: "fire";

@@ -42,7 +42,7 @@ The table below gives the main scenarios, the common reading for each, and where
 | Fireworks | Celebration, excitement, a vivid season | Section below |
 | Burning something on purpose | Deliberately letting go of the past | Section below |
 | Is seeing fire good or bad? | Depends on whether the fire feels controlled | Full guide: [seeing fire in a dream](/dream/seeing-fire/) |
-| Fire and spiritual meaning | Traditions differ widely | Full guide: spiritual meaning of fire |
+| Fire and spiritual meaning | Traditions differ widely | Full guide: [spiritual meaning of fire](/dream/fire-spiritual-meaning/) |
 
 ## What Fire Often Stands For
 
@@ -102,7 +102,7 @@ Jungian readings treat fire as an image of psychic energy and transformation. Th
 
 ## Cultural and Spiritual Perspectives
 
-Fire carries strong symbolism in many cultures, as both a source of life and a force of destruction. Religious traditions use fire to represent purification, judgment, devotion, or spiritual presence, and their interpretations of fire dreams differ widely. Some readings treat a dream fire as a message about purity or zeal, others as a warning about anger or harm. If a specific tradition matters to you, consult its own texts or a knowledgeable member of that community. In the future, our spiritual meaning of fire page covers these readings in more depth.
+Fire carries strong symbolism in many cultures, as both a source of life and a force of destruction. Religious traditions use fire to represent purification, judgment, devotion, or spiritual presence, and their interpretations of fire dreams differ widely. Some readings treat a dream fire as a message about purity or zeal, others as a warning about anger or harm. If a specific tradition matters to you, consult its own texts or a knowledgeable member of that community. Our [spiritual meaning of fire](/dream/fire-spiritual-meaning/) page covers these readings in more depth.
 
 ## Questions to Sit With After a Fiery Dream
 
