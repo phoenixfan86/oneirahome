@@ -13,10 +13,10 @@ export const getStaticPaths = (async ({ paginate }) => {
 
   // const allCategories = [...new Set(allDreams.map((entry: CollectionEntry<'dreams'>) => entry.data.category))];
 
-  const MIN_ARTICLES_PER_CATEGORY = 3;
+  // const MIN_ARTICLES_PER_CATEGORY = 3;
 
 const allCategories = [...new Set(allDreams.map((e: CollectionEntry<'dreams'>) => e.data.category))]
-  .filter((c: string) => allDreams.filter((e: CollectionEntry<'dreams'>) => e.data.category === c).length >= MIN_ARTICLES_PER_CATEGORY);
+  .filter((c: string) => allDreams.filter((e: CollectionEntry<'dreams'>) => e.data.category === c).length);
 
   return allCategories.flatMap((category: string) => {
     const filtered = allDreams
@@ -112,7 +112,10 @@ const copy = categoryCopy[category] ?? {
 
 const pageNumbers = getPageNumbers(page.currentPage, page.lastPage);
 const basePath = Astro.url.pathname.replace(/\/\d+\/?$/, '').replace(/\/$/, '');
-const robots = page.currentPage > 1 ? 'noindex, follow' : 'index, follow';
+const isThin = page.total < 3;
+const robots = page.currentPage > 1 || isThin ? 'noindex, follow' : 'index, follow';
+
+// const robots = page.currentPage > 1 ? 'noindex, follow' : 'index, follow';
 
 const pageUrl = (n: number) => (n === 1 ? `${basePath}/` : `${basePath}/${n}/`);
 const prevHref = page.currentPage > 1 ? pageUrl(page.currentPage - 1) : null;
