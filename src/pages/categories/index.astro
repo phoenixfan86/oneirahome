@@ -12,15 +12,19 @@ const categoryCounts = allDreams.reduce((acc: Record<string, number>, entry: Col
   return acc;
 }, {} as Record<string, number>);
 
-const categories = Object.entries(categoryCounts).sort(
-  (a, b) => b[1] - a[1]
-) as [string, number][];
+// const categories = Object.entries(categoryCounts).sort(
+//   (a, b) => b[1] - a[1]
+// ) as [string, number][];
+
+const categories = Object.entries(categoryCounts)
+  .filter(([, n]) => n >= 3)
+  .sort((a, b) => b[1] - a[1]) as [string, number][];
 
 const pageTitle = `${categories.length} Dream Categories | Oneira Home`;
 const pageDescription = `Browse dream meanings by category - animals, people, places, emotions, and more. ${categories.length} categories covered so far.`;
 ---
 <BaseLayout title={pageTitle} description={pageDescription}>
-  <h1>Browse by Category | Oneira Home</h1>
+  <h1>Browse by Category</h1>
   <p>{categories.length} categories covered so far — pick one to see dream meanings that fall under it.</p>
 
   <ul class="cat-grid">

@@ -11,7 +11,12 @@ export const getStaticPaths = (async ({ paginate }) => {
     ({ data }: CollectionEntry<'dreams'>) => !data.draft
   );
 
-  const allCategories = [...new Set(allDreams.map((entry: CollectionEntry<'dreams'>) => entry.data.category))];
+  // const allCategories = [...new Set(allDreams.map((entry: CollectionEntry<'dreams'>) => entry.data.category))];
+
+  const MIN_ARTICLES_PER_CATEGORY = 3;
+
+const allCategories = [...new Set(allDreams.map((e: CollectionEntry<'dreams'>) => e.data.category))]
+  .filter((c: string) => allDreams.filter((e: CollectionEntry<'dreams'>) => e.data.category === c).length >= MIN_ARTICLES_PER_CATEGORY);
 
   return allCategories.flatMap((category: string) => {
     const filtered = allDreams
@@ -107,6 +112,11 @@ const copy = categoryCopy[category] ?? {
 
 const pageNumbers = getPageNumbers(page.currentPage, page.lastPage);
 const basePath = Astro.url.pathname.replace(/\/\d+\/?$/, '').replace(/\/$/, '');
+const robots = page.currentPage > 1 ? 'noindex, follow' : 'index, follow';
+
+const pageUrl = (n: number) => (n === 1 ? `${basePath}/` : `${basePath}/${n}/`);
+const prevHref = page.currentPage > 1 ? pageUrl(page.currentPage - 1) : null;
+const nextHref = page.currentPage < page.lastPage ? pageUrl(page.currentPage + 1) : null;
 
 const listSchema = buildListSchema({
   name: pageTitle,
@@ -116,7 +126,7 @@ const listSchema = buildListSchema({
   entries: page.data,
 });
 ---
-<BaseLayout title={pageTitle} description={pageDescription} schema={listSchema}>
+<BaseLayout title={pageTitle} description={pageDescription} schema={listSchema} robots={robots}>
   <h1>
     {page.currentPage === 1 ? copy.h1 : `${copy.h1} — Page ${page.currentPage}`}
   </h1>
@@ -146,7 +156,7 @@ const listSchema = buildListSchema({
   </ul>
 
   <nav class="pagination" aria-label="Pagination">
-  {page.url.prev ? <a href={page.url.prev}>← Previous</a> : <span />}
+  {prevHref ? <a href={prevHref}>← Previous</a> : <span />}
 
   <div class="page-numbers">
     {pageNumbers.map((n) =>
@@ -164,6 +174,6 @@ const listSchema = buildListSchema({
     )}
   </div>
 
-  {page.url.next ? <a href={page.url.next}>Next →</a> : <span />}
+  {nextHref ? <a href={nextHref}>Next →</a> : <span />}
 </nav>
 </BaseLayout>

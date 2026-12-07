@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { GetStaticPaths, Page } from 'astro';
 import { buildListSchema } from '../../../lib/schema';
 import { getThumbPath } from '../../../lib/thumb';
+import { getEligibleTags } from '../../../lib/tags';  
 
 export const getStaticPaths = (async ({ paginate }) => {
   const allDreams = await getCollection(
@@ -11,9 +12,9 @@ export const getStaticPaths = (async ({ paginate }) => {
     ({ data }: CollectionEntry<'dreams'>) => !data.draft
   );
 
-  const allTags = [...new Set(allDreams.flatMap((entry: CollectionEntry<'dreams'>) => entry.data.tags))];
+  const eligibleTags = await getEligibleTags();
 
-  return allTags.flatMap((tag: string) => {
+  return eligibleTags.flatMap((tag: string) => {
     const filtered = allDreams
       .filter((entry: CollectionEntry<'dreams'>) => entry.data.tags.includes(tag))
       .sort(
