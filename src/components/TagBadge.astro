@@ -1,13 +1,19 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { getEligibleTags } from '../lib/tags';
+
 const allDreams = await getCollection(
   'dreams',
   ({ data }: CollectionEntry<'dreams'>) => !data.draft
 );
 
-const allTags = Array.from(
-  new Set(allDreams.flatMap((entry: CollectionEntry<'dreams'>) => entry.data.tags))
-).sort((a: string, b: string) => a.localeCompare(b));
+// const allTags = Array.from(
+//   new Set(allDreams.flatMap((entry: CollectionEntry<'dreams'>) => entry.data.tags))
+// ).sort((a: string, b: string) => a.localeCompare(b));
+
+const allTags = (await getEligibleTags()).sort((a: string, b: string) =>
+  a.localeCompare(b)
+);
 
 const VISIBLE_COUNT = 9;
 
