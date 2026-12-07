@@ -1020,6 +1020,1011 @@
       "source": "/img/zombie-thumb.webp",
       "destination": "/img/dreams-about-zombie-thumb.webp",
       "permanent": true
+    },
+    {
+      "source": "/tags/transition/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/travel/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/competition/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/achievement/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/preparedness/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/teamwork/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/guidance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/peace/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/nurturing/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/introspection/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/instincts/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/strength/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/productivity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/social-connections/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/overwork/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/trust/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/betrayal/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-doubt/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/suppression/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/avoidance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/nightmare/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/time-management/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/perfectionism/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/perspective/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/vitality/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotion/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/jungian/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/uncertainty/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotional-pain/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/conflict/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/home/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/family/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/warning/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/anima/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/exploration/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/hiding/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/aspirations/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/time/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/deadlines/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/tenacity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/neglect/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/persistence/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotional-release/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/relief/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/suppressed-emotions/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/connection/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/expression/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/endings/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/deceased-parent/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/visitation-dream/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/memory/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/closure/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/inner-shadow/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/struggle/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/isolation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/divorce/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/separation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/dog/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/opportunities/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/choices/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/instability/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/life-changes/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/status/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unresolved-feelings/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/nostalgia/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/jealousy/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/reconciliation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/exam/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/education/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/falling/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/imposter-syndrome/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/career-pressure/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/purification/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/faith/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/meaning/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/destruction/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/anger/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/insight/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/setbacks/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/obstacles/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/frustration/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/cleansing/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unconscious/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unresolved-issues/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/creation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/aging/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/vanity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/halloween/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/seasonal/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/the-unknown/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unresolved-memories/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotional-baggage/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/energy/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/autonomy/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/instinct/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/psychology/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/recovery/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/health/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/mind/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-reliance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/evaluation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/impostor-syndrome/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/access/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-discovery/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/opportunity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/authority/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/leadership/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/power/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/romance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-acceptance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/integration/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/personal-power/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/courage/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/career-change/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotional-security/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/responsibility/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/cat/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/pet-death/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/communication/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/technology/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/finances/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/confusion/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/navigation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-reflection/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/truth/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/perception/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/paper-money/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/theft/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/gifts/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/shadow-self/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/cycles/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/goals/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/challenges/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/life-transitions/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/new-home/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/regret/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/exposure/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/shame/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/nightmares/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/recurring-dreams/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/vivid-dreams/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/discovery/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/depth/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/owl-dream/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/wisdom/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/clarity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/white-owl/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/brown-owl/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/night/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/embarrassment/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/letting-go/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/body/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/confinement/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/restriction/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/trapped/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/public-speaking/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/stage-fright/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/judgment/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-expression/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/confidence/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/grounding/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/stuck/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/release/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/hope/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/positivity/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/learning/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/intimacy/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unmet-needs/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/power-dynamics/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/life-path/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/direction/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/harmony/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/snake/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/danger/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/entanglement/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/patience/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/emotional-turmoil/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/renewal/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unseen-potential/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/unpreparedness/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/self-evaluation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/raw-emotion/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/future/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/overwhelming-emotions/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/deep-stress/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/crisis/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/slow-progress/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/duality/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/conflicting-choices/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/hidden-potential/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/suppressed-anger/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/creative-tension/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/commitment/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/union/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/abundance/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/validation/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/fortune/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/social-instinct/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/overwhelm/",
+      "destination": "/tags/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/detachment/",
+      "destination": "/tags/",
+      "permanent": true
     }
   ]
 }
