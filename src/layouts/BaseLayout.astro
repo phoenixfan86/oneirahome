@@ -143,10 +143,10 @@ const totalDreams = await getDreamCount();
 
     <Analytics />
     <!-- ads -->
+     <slot name="head" />
     <script is:inline>
        (function(s){s.dataset.zone='12444544',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))
        </script>
-       <slot name="head" />
   </head>
   <body>
   <StarField />
