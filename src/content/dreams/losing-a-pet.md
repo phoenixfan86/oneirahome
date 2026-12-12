@@ -1,7 +1,7 @@
 ---
-title: "Dream of Losing a Pet? Lost Dog and Cat Meanings"
+title: "Lost Dog Dream Meaning: Missing, Searching and Returning"
 symbol: "losing a pet"
-description: "Dreamed your dog or cat went missing? See what each scenario may mean, from searching in a panic to finding them safe. Read the full guide."
+description: "Dreaming your dog is missing or lost? See what a lost dog dream may mean, from searching in panic to finding your dog safe, and what to reflect on."
 img: "/img/dreams-about-losing-a-pet.webp"
 category: "events"
 tags: ["grief", "loss", "emotional-security", "responsibility", "dog", "cat", "pet-death"]
