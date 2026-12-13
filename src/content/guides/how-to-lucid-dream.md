@@ -35,7 +35,7 @@ Sleep researchers have found that lucid dreaming is linked to increased activity
 
 None of these will give you a lucid dream on the first shot. Like most sleep-related skills, consistency matters way more than any single trick. But here are the classics:
 
-- **Reality checks.** Throughout the day, pause and genuinely ask yourself: *"Am I dreaming right now?"* Then do something that behaves differently in dreams - like reading a line of text twice (does it change?) or looking at your hands (do they look weird?). Done enough times while awake, the habit can carry over into your dreams and trigger that "aha" moment.
+- **Reality checks.** Throughout the day, pause and genuinely ask yourself: *"Am I dreaming right now?"* Then do something that behaves differently in dreams - like reading a line of text twice (does it change?) or looking at your hands (do they look weird?). Done enough times while awake, the habit can carry over into your dreams and trigger that "aha" moment. Reality checks also help when a dream feels like waking life, because they show whether you are still asleep. For what that looks like in a loop, see our [false awakening loop guide](/guides/false-awakenings-loop-dreams/).
 
 - **Dream journaling.** Write down your dreams immediately after waking - even if all you remember is a fragment. This trains your brain to notice recurring dream patterns and signs, and it also improves your overall dream recall, which is pretty much a prerequisite for lucidity. Can't remember your dreams? Can't get lucid in them.
 

@@ -35,7 +35,7 @@ In the language of dreams, your clothes are like your social armor - the "mask" 
 
 - **Frantic searching for cover:** If you're spending the whole dream scrambling for a towel, a jacket, or even a potted plant to hide behind, it's usually a boundary issue. Maybe someone in your life is invading your privacy, or you've shared too much too soon and now you regret it. Your subconscious is waving a flag: *"Something feels off about how exposed you are right now."*
 
-- **Feeling totally chill about it:** Not all naked dreams are nightmares. If you're comfortable, relaxed, or even empowered without clothes, that's actually a beautiful sign. It usually points to **authenticity** - you're letting go of the need to perform for others and embracing your true self without shame. That's a pretty big milestone.
+- **Feeling totally chill about it:** Not all naked dreams are nightmares. If you're comfortable, relaxed, or even empowered without clothes, that's actually a beautiful sign. It usually points to **authenticity** - you're letting go of the need to perform for others and embracing your true self without shame. That's a pretty big milestone. Feeling totally chill about it: Not all naked dreams are nightmares. If you're comfortable, relaxed, or even empowered without clothes, that's actually a beautiful sign. It usually points to authenticity - you're letting go of the need to perform for others and embracing your true self without shame. That's a pretty big milestone. For a different kind of exposure, where the embarrassment is about a private act being seen, see our [poop dream guide](/dream/poop/).
 
 ## What Psychologists Say About the Bare Truth
 

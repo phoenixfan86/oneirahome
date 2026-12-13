@@ -1,7 +1,7 @@
 ---
-title: "Owl Dream Meaning: White and Brown Owls and What They Signal"
+title: "Owl in a Dream: Meaning of Staring, White and Brown Owls"
 symbol: "owl"
-description: "Dreaming of an owl? Learn what white and brown owls may mean, from a staring owl to one hunting in the dark, and what owls may signal about intuition and clarity."
+description: "Seeing an owl in your dream? Learn what an owl in a dream may mean, from a staring owl to one hunting at night, and what it may say about intuition."
 img: "/img/dreams-about-owl.webp"
 category: "animals"
 tags: ["owl-dream", "intuition", "wisdom", "clarity", "white-owl", "brown-owl", "night"]

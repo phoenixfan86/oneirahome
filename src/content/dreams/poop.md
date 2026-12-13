@@ -1,8 +1,8 @@
 ---
-title: "Dreaming of Poop? What It May Mean, From Embarrassment to Letting Go"
+title: "Dreaming of Poop: Meaning of Poop Dreams and Pooping in Public"
 h1: "Dreaming of poop meaning"
 symbol: "poop"
-description: "Dreaming of poop? Learn what it may mean, from pooping in public to poop everywhere, and why these dreams often relate to control, embarrassment, and letting go."
+description: "Dreaming about poop or pooping in public? Learn what poop dreams may mean, from embarrassment to letting go, and what the feeling in the dream reveals."
 img: "/img/dreams-about-poop.webp"
 category: "body"
 tags: ["embarrassment", "control", "letting-go", "body", "shame", "responsibility"]

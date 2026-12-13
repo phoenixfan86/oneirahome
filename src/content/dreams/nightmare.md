@@ -31,7 +31,7 @@ The useful question is rarely "what does this monster or disaster mean?" It is m
 
 ## Recurring Nightmares
 
-A nightmare that returns, sometimes with the same setting or ending, usually signals an ongoing emotional theme. It often points to something that has stayed unresolved: a fear you have not named, a conflict you keep avoiding, or a situation that feels like a repeat of an older one.
+A nightmare that returns, sometimes with the same setting or ending, usually signals an ongoing emotional theme. It often points to something that has stayed unresolved: a fear you have not named, a conflict you keep avoiding, or a situation that feels like a repeat of an older one. Some repeating nightmares take the form of a loop, where each awakening leads back into the same dream. For that pattern, see our [false awakening loop guide](/guides/false-awakenings-loop-dreams/).
 
 Look for what changed around the time the nightmare started. A new responsibility, a loss, or a period of pressure can bring a familiar nightmare back. Recurring nightmares that are tied to a specific memory or event deserve particular care, as discussed below.
 

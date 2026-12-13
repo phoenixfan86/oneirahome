@@ -42,7 +42,7 @@ Across interpretive traditions, the bear is linked with strength, self-containme
 
 ### Strength, Power, and Personal Boundaries
 
-A bear that stands calmly in the dream often points to a sense of strength you have, even if you do not use it openly. The dream may be asking whether your boundaries are clear enough to protect your time and energy.
+A bear that stands calmly in the dream often points to a sense of strength you have, even if you do not use it openly. The dream may be asking whether your boundaries are clear enough to protect your time and energy. Other animals of the night and the forest are often read as messages from intuition, such as an [owl in a dream](/dream/owl/), which may point to watchfulness and clarity.
 
 ### The Mama Bear and the Overbearing Person
 

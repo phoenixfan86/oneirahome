@@ -61,7 +61,7 @@ Forgetting a procedure, freezing at your desk, or feeling that you have no idea 
 
 ### Quitting or Walking Out
 
-Sometimes the dream shows you leaving, rather than being let go. This can reflect a wish for autonomy, relief from burnout, or a change of direction that you have not yet admitted. The feeling on waking matters: relief suggests the current role has become a burden, while guilt may point to a sense of obligation you have not yet examined.
+Sometimes the dream shows you leaving, rather than being let go. This can reflect a wish for autonomy, relief from burnout, or a change of direction that you have not yet admitted. The feeling on waking matters: relief suggests the current role has become a burden, while guilt may point to a sense of obligation you have not yet examined. If the feeling is less about wanting to leave and more about being stuck, see our [being trapped dream guide](/dream/being-trapped/).
 
 ### Waking Up Jobless
 

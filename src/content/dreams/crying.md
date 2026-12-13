@@ -1,7 +1,7 @@
 ---
-title: "Crying in a Dream: Meaning of Tears, Grief & Relief"
+title: "Crying in a Dream: What Tears in Sleep May Mean"
 symbol: "crying"
-description: "Dreaming of crying? Learn what tears in a dream may mean, from suppressed grief and emotional release to joy and relief, and why some people wake up in tears."
+description: "Crying in your dream? Learn what tears in a dream may mean, from grief to relief, and what waking up in tears may reflect."
 img: "/img/dreams-about-crying.webp"
 category: "emotions"
 tags: ["grief", "emotional-release", "relief", "suppressed-emotions", "healing"]
@@ -46,6 +46,7 @@ Feeling deep sorrow in a dream without being able to shed a single tear is a dis
 ## Crying in a Dream and Suppressed Grief
 
 Many people dream about crying during a period of mourning, even when they have been functioning normally in daily life. The dream can be the mind's way of making room for grief that the waking routine has not allowed. If you have recently lost someone, or a relationship has ended, tearful dreams are a common and understandable response.
+Crying in a dream can also be tied to grief for someone who has died, which is why tears often appear after a loss. For a related scenario, see our [dream about a deceased parent](/dream/deceased-parent/) or [losing a pet](/dream/losing-a-pet/).
 
 ## What Dream Research Says About Emotions in Dreams
 
