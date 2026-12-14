@@ -1,8 +1,8 @@
 ---
-title: "Dream About Drowning: Meaning & Interpretation"
+title: "Drowning Dream Meaning: Feeling Overwhelmed or Being Saved"
 h1: "Drowning Dream Meaning: Interpretation and Symbolism"
 symbol: "drowning"
-description: "What does it mean to dream about drowning? Explore the common scenarios and psychological meaning behind this dream."
+description: "Dreaming of drowning? Learn what a drowning dream may mean, from feeling overwhelmed to being rescued, and what the water in the dream may reflect."
 img: "/img/dreams-about-drowning.webp"
 category: "events"
 tags: ["overwhelmed", "emotions", "helplessness", "stress"]
