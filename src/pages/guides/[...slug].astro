@@ -73,6 +73,10 @@ const schemaList = faqSchema
   schema={schemaList}
   tocItems={tocItems}
 >
+<Fragment slot="head">
+  <!-- ADS -->
+    <script is:inline>(function(s){s.dataset.zone='12493426',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+</Fragment>
   <article>
     <h1>{entry.data.h1 ?? entry.data.title}</h1>
     <ShareButtons url={canonicalUrl} title={entry.data.title} />
