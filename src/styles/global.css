@@ -1095,6 +1095,7 @@ article li {
 	}
 	.main-nav {
 		flex-direction: row;
+		gap: 15px;
 	}
 	.home {
 		transform: translateX(5px);
