@@ -427,6 +427,14 @@ article img {
 	border-radius: var(--radius-sm);
 	box-shadow: 0 0 8px var(--color-text-muted);
 }
+article li {
+	padding: 5px 10px;
+	margin: 5px 0;
+	background: var(--color-3);
+	border-left: 2px solid var(--color-text-muted);
+	border-right: 2px solid var(--color-text-muted);
+	border-radius: var(--radius-sm);
+}
 
 .listen-btn {
 	display: inline-flex;
