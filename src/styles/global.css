@@ -427,6 +427,9 @@ article img {
 	border-radius: var(--radius-sm);
 	box-shadow: 0 0 8px var(--color-text-muted);
 }
+article ul {
+	list-style: none;
+}
 article li {
 	padding: 5px 10px;
 	margin: 5px 0;
@@ -1101,6 +1104,9 @@ article li {
 	}
 	article img {
 		width: 90%;
+	}
+	article ul {
+		padding-left: 15px;
 	}
 	.cat-grid {
 		grid-template-columns: repeat(2, 1fr);
