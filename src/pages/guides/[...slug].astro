@@ -73,15 +73,23 @@ const schemaList = faqSchema
   schema={schemaList}
   tocItems={tocItems}
 >
-<Fragment slot="head">
-  <!-- ADS -->
-    <script is:inline>
-      (function(s){s.dataset.zone='12505498',s.src='https://n6wxm.com/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))
-    </script>
-</Fragment>
   <article>
     <h1>{entry.data.h1 ?? entry.data.title}</h1>
     <ShareButtons url={canonicalUrl} title={entry.data.title} />
+    <Fragment slot="head">
+      <div class="site-ads">
+        <script is:inline>
+          atOptions = {
+            'key' : '8c9cb67732c421c909f30d38c3a53f34',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script is:inline data-cfasync="false" src="https://bauval.org/22/8c9cb67732c421c909f30d38c3a53f34"></script>
+     </div>
+    </Fragment>
     {entry.data.img && (
       <div class="dream-img">
         <img

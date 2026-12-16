@@ -137,7 +137,7 @@ th {
 }
 
 .container {
-	max-width: 720px;
+	max-width: 750px;
 	margin: 0 auto;
 	padding: 1rem 1.5rem;
 	border-radius: var(--radius-sm);
@@ -459,7 +459,7 @@ article li {
 
 .sidebar {
 	position: sticky;
-	max-width: 350px;
+	max-width: 320px;
 	right: 0;
 	top: 1.5rem;
 	display: flex;
@@ -478,6 +478,11 @@ article li {
 	text-transform: uppercase;
 	letter-spacing: 0.04em;
 	margin-bottom: 0.75rem;
+}
+.site-ads {
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 .new-dreams .sidebar-list a {
 	text-transform: capitalize;
