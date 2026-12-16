@@ -483,6 +483,16 @@ article li {
 	display: flex;
 	align-items: center;
 	justify-content: center;
+	width: 100%;
+	overflow: hidden;
+}
+
+.ad-desktop {
+	display: block;
+}
+
+.ad-mobile {
+	display: none;
 }
 .new-dreams .sidebar-list a {
 	text-transform: capitalize;
@@ -1060,6 +1070,13 @@ article li {
 		flex-direction: column;
 		gap: 5px;
 		font-size: 10px;
+	}
+	.ad-desktop {
+		display: none;
+	}
+
+	.ad-mobile {
+		display: block;
 	}
 	.sidebar {
 		position: static;
