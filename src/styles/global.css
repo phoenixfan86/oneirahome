@@ -1122,6 +1122,13 @@ article li {
 	.home {
 		transform: translateX(5px);
 	}
+	.breadcrumb li {
+		font-size: 10px;
+		margin: 10px 0;
+		padding-left: 0;
+		background: none;
+		border: none;
+	}
 	article h2 {
 		font-size: 1.2rem;
 	}
