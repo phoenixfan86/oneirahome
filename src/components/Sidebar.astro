@@ -4,6 +4,7 @@ import RandomDreams from './RandomDreams.astro';
 import MoonPhase from './MoonPhase.astro';
 import NewDreams from './NewDreams.astro';
 import AdsSlots from './AdsSlots.astro';
+import Sociallinks from './Sociallinks.astro';
 
 interface Props {
   currentSlug?: string;
@@ -67,7 +68,9 @@ const categories = Object.entries(categoryCounts).sort(
         <a href="/tags/">Browse all themes →</a>
       </p>
     </section>
-    
+    <div class="sidebar-section">
+      <Sociallinks variant="sidebar" title="Follow Oneira Home" />
+    </div>
   </di>
 </aside>
 

@@ -1,0 +1,45 @@
+---
+const profiles = [
+  { name: 'X', url: 'https://x.com/Oneirahome', img:'/img/icons/x-icon.webp' },
+  { name: 'Pinterest', url: 'https://www.pinterest.com/oneirahome', img: '/img/icons/pinterest-icon.webp' },
+  { name: 'Tumblr', url: 'https://www.tumblr.com/oneirahome', img:'/img/icons/tumblr-icon.webp' },
+  { name: 'YouTube', url: 'https://www.youtube.com/@oneirahome', img:'/img/icons/youtube-icon.webp' },
+  { name: 'Bluesky', url: 'https://bsky.app/profile/oneirahome.com', img:'/img/icons/bluesky-icon.webp' },
+  { name: 'Threads', url: '' },
+].filter((p) => p.url);
+
+interface Props {
+  variant?: 'footer' | 'sidebar';
+  title?: string;
+}
+
+const { variant = 'footer', title = 'Follow us' } = Astro.props;
+---
+
+{profiles.length > 0 && (
+  <nav class:list={['social-links', `social-links--${variant}`]} aria-label={title}>
+    {variant === 'sidebar' && <h2>{title}</h2>}
+    <ul>
+      {profiles.map((p) => (
+        <li>
+          <a
+            href={p.url}
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            aria-label={`${p.name} profile`}
+          >
+            {p.img ? (
+              <img 
+              src={p.img} 
+              alt={p.name} 
+              class="social-img"
+              /> 
+          ):(
+          <span>{p.name}</span>
+          )}            
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}
