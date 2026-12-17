@@ -1,0 +1,56 @@
+---
+// Native-банер Adsterra (формат 4:1).
+// Використання: <NativeBanner id="container-..." src="https://bauval.org/21/..." />
+interface Props {
+  id: string;
+  src: string;
+}
+
+const { id, src } = Astro.props;
+---
+
+<div class="native-ad">
+  <p class="ad-label">Advertisement</p>
+  <div id={id} class="native-ad__slot"></div>
+</div>
+
+<script define:vars={{ id, src }}>
+  const host = location.hostname;
+  const isLocal =
+    host === 'localhost' ||
+    host === '127.0.0.1' ||
+    host.endsWith('.local') ||
+    /^(192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(host);
+
+  const wrapper = document.getElementById(id)?.parentElement;
+
+  if (isLocal) {
+    wrapper?.remove();
+  } else {
+    const script = document.createElement('script');
+    script.src = src;
+    script.async = true;
+    script.fetchPriority = 'high';
+    script.setAttribute('data-cfasync', 'false');
+    document.body.appendChild(script);
+  }
+</script>
+
+<style>
+  .native-ad {
+    margin: 2rem auto;
+    max-width: 100%;
+  }
+  .ad-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+    margin: 0 0 0.4rem;
+    text-align: left;
+  }
+  .native-ad__slot {
+    width: 100%;
+    min-height: 120px; /* резерв місця під формат 4:1 на широких екранах */
+  }
+</style>

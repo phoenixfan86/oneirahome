@@ -1,0 +1,98 @@
+---
+// Рекламні блоки Adsterra. Використання:
+//   <AdsterraSlot variant="leaderboard" />   728×90 на ПК, 320×50 на телефоні
+//   <AdsterraSlot variant="skyscraper" />    160×600 лише на ПК
+interface Props {
+  variant: 'leaderboard' | 'skyscraper';
+  class?: string;
+}
+
+const { variant, class: className = '' } = Astro.props;
+
+const configs = {
+  leaderboard: {
+    desktop: { key: '8c9cb67732c421c909f30d38c3a53f34', width: 728, height: 90 },
+    mobile: { key: '7ecc54a58e424eee5ca01c1ce8682840', width: 320, height: 50 },
+  },
+  skyscraper: {
+    desktop: { key: '0489dad0942196d38869583d9df2e8f7', width: 160, height: 600 },
+    mobile: null,
+  },
+} as const;
+
+const config = configs[variant];
+---
+
+<div
+  class:list={['site-ad', `site-ad--${variant}`, className]}
+  data-adsterra
+  data-ad-config={JSON.stringify(config)}
+></div>
+
+<style>
+  .site-ad {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem auto;
+    overflow: hidden;
+  }
+  /* Резервуємо місце, щоб сторінка не стрибала після завантаження реклами */
+  .site-ad--leaderboard { min-height: 90px; }
+  .site-ad--skyscraper { min-height: 600px; }
+
+  @media (max-width: 860px) {
+    .site-ad--leaderboard { min-height: 50px; }
+    .site-ad--skyscraper { display: none; }
+  }
+</style>
+
+<script>
+  const isLocal =
+    /^(localhost|127\.0\.0\.1|192\.168\.|10\.|172\.(1[6-9]|2\d|3[01])\.)/.test(location.hostname) ||
+    location.hostname.endsWith('.local');
+
+  const slots = Array.from(document.querySelectorAll<HTMLElement>('[data-adsterra]'));
+
+  if (!isLocal && slots.length > 0) {
+    const isMobile = window.matchMedia('(max-width: 860px)').matches;
+    let index = 0;
+
+    // Блоки вантажаться по одному: Adsterra читає глобальну змінну atOptions,
+    // тому наступний блок стартує лише після завантаження попереднього.
+    const loadNext = () => {
+      if (index >= slots.length) return;
+
+      const slot = slots[index++];
+      const cfg = JSON.parse(slot.dataset.adConfig ?? '{}');
+      const ad = isMobile ? cfg.mobile : cfg.desktop;
+
+      if (!ad) {
+        slot.hidden = true;
+        loadNext();
+        return;
+      }
+
+      const options = document.createElement('script');
+      options.textContent = `atOptions = {
+        'key': '${ad.key}',
+        'format': 'iframe',
+        'height': ${ad.height},
+        'width': ${ad.width},
+        'params': {}
+      };`;
+
+      const lib = document.createElement('script');
+      lib.src = `https://bauval.org/22/${ad.key}`;
+      lib.setAttribute('data-cfasync', 'false');
+      lib.async = true;
+      lib.onload = loadNext;
+      lib.onerror = loadNext;
+
+      slot.append(options, lib);
+    };
+
+    loadNext();
+  } else {
+    slots.forEach((slot) => (slot.hidden = true));
+  }
+</script>

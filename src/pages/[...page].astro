@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { GetStaticPaths, Page } from 'astro';
 import { buildListSchema } from '../lib/schema';
 import { getThumbPath } from '../lib/thumb';
+import AdsSlots from '../components/AdsSlots.astro';
 
 export const getStaticPaths = (async ({ paginate }) => {
   const allDreams = await getCollection(
@@ -73,6 +74,7 @@ const listSchema = buildListSchema({
 <BaseLayout title={pageTitle} description={pageDescription} schema={listSchema}>
   {isFirstPage && (
     <>
+    <AdsSlots variant="leaderboard" />
       <h1>Dream Dictionary</h1>
       <p> Explore all dream meanings and look up what your dream might mean.
   Every entry below has been reviewed before publishing.</p>
