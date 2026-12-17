@@ -53,7 +53,7 @@ Or searching the dark for a lost animal can also feel like looking for something
 
 ## Dreaming About a Pet Dying or Being Dead
 
-A pet that dies in a dream is one of the most painful versions, and it often connects to grief. If your animal has died in real life, the dream may be a way of revisiting that loss, especially if you have not yet had space to feel it. If the animal is alive, a dream about its death can reflect fear of losing something precious or a sense that a stage of life is ending. Many interpreters also note that these dreams can help process guilt or unfinished feelings about a goodbye.
+A pet that dies in a dream is one of the most painful versions, and it often connects to grief. If your animal has died in real life, the dream may be a way of revisiting that loss, especially if you have not yet had space to feel it. If the animal is alive, a dream about its death can reflect fear of losing something precious or a sense that a stage of life is ending. Many interpreters also note that these dreams can help process guilt or unfinished feelings about a goodbye. Grief can also show up as tears in a dream, which is covered in our [crying in a dream guide](/dream/crying/).
 
 These readings are interpretations, not guarantees about the animal's health or the future.
 

@@ -50,7 +50,11 @@ Jumping on purpose usually suggests something else. It can reflect a wish to esc
 
 ## Being Pushed Off a Building
 
-If another person or a force pushes you, the dream often highlights a sense of being undermined. This can point to a colleague who feels like a rival, a relationship where you feel controlled, or an expectation that others have placed on you without asking how you feel about it.
+If another person or a force pushes you, the dream often highlights a sense of being undermined. This can point to a colleague who feels like a rival, a relationship where you feel controlled, or an expectation that others have placed on you without asking how you feel about it. 
+
+The key question is who is doing the pushing. Naming that person, or that pressure, is often the most useful step in understanding the dream.
+
+If another person or a force pushes you, the dream often highlights a sense of being undermined. This can point to a colleague who feels like a rival, a relationship where you feel controlled, or an expectation that others have placed on you without asking how you feel about it. If the fall keeps coming back as a repeating nightmare, see our [nightmare guide](/dream/nightmare/) for patterns that repeat.
 
 The key question is who is doing the pushing. Naming that person, or that pressure, is often the most useful step in understanding the dream.
 

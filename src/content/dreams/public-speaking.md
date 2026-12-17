@@ -75,7 +75,7 @@ A silent microphone or a voice that will not come out can reflect the sense of b
 
 ### Being Unprepared or Exposed
 
-Arriving unprepared, or on stage in the wrong clothes, often reflects vulnerability: a worry that others will see the gap between how you appear and how you feel. This scenario overlaps with dreams about [being naked in public](/dream/naked-in-public/), which also centre on exposure.
+Arriving unprepared, or on stage in the wrong clothes, often reflects vulnerability: a worry that others will see the gap between how you appear and how you feel. This scenario overlaps with dreams about [being naked in public](/dream/naked-in-public/), which also centre on exposure. Losing hair in front of a crowd can carry a similar worry about being seen, and our [hair falling out dream guide](/dream/hair-falling-out/) covers that scenario.
 
 ### Speaking to an Empty Room
 
