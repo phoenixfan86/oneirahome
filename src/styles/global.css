@@ -524,7 +524,7 @@ article li {
 }
 .new-dream-date {
 	display: block;
-	font-size: 0.75rem;
+	font-size: 0.6rem;
 	color: var(--color-text-muted);
 	margin-top: 0.1rem;
 }
@@ -537,6 +537,11 @@ article li {
 
 .new-item a {
 	border-bottom: none !important;
+	font-size: 13px;
+}
+
+.new-guides {
+	margin-top: 40px;
 }
 
 .sidebar-list {
@@ -1106,6 +1111,37 @@ article li {
 }
 .social-img {
 	width: 35px;
+}
+
+.chrono-quiz fieldset {
+	border: none;
+	padding: 0;
+	margin: 0 0 1.5rem;
+}
+.chrono-quiz legend {
+	font-weight: 600;
+	margin-bottom: 0.5rem;
+}
+.chrono-quiz label {
+	display: block;
+	padding: 0.35rem 0;
+	cursor: pointer;
+}
+.chrono-quiz__submit {
+	padding: 0.6rem 1.2rem;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+}
+.chrono-quiz__result {
+	margin-top: 2rem;
+	padding: 1.25rem;
+	border-radius: 12px;
+	background: var(--color-bg-alt);
+}
+.chrono-quiz__note {
+	font-size: 0.9rem;
+	color: var(--color-text-muted);
 }
 
 @media (max-width: 860px) {

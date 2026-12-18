@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import RandomDreams from './RandomDreams.astro';
 import MoonPhase from './MoonPhase.astro';
 import NewDreams from './NewDreams.astro';
+import NewGuides from './NewGuides.astro';
 import AdsSlots from './AdsSlots.astro';
 import FollowLinks from './FollowLinks.astro';
 
@@ -31,6 +32,7 @@ const categories = Object.entries(categoryCounts).sort(
       <MoonPhase />
     </section>
     <NewDreams />
+    <NewGuides/>
     
 <section class="sidebar-section">
   <div class="site-ads" data-ads="adst" hidden>

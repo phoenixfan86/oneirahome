@@ -1,0 +1,116 @@
+
+<section class="chrono-quiz" data-chrono-quiz>
+  <form class="chrono-quiz__form">
+    <fieldset>
+      <legend>1. On a free day with no alarm, when do you usually wake up?</legend>
+      <label><input type="radio" name="q1" value="1" required /> Before 6:30</label>
+      <label><input type="radio" name="q1" value="2" /> Between 6:30 and 8:00</label>
+      <label><input type="radio" name="q1" value="3" /> Between 8:00 and 10:00</label>
+      <label><input type="radio" name="q1" value="4" /> After 10:00</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. When do you naturally start to feel sleepy in the evening?</legend>
+      <label><input type="radio" name="q2" value="1" required /> Before 21:30</label>
+      <label><input type="radio" name="q2" value="2" /> Between 21:30 and 23:00</label>
+      <label><input type="radio" name="q2" value="3" /> Between 23:00 and 01:00</label>
+      <label><input type="radio" name="q2" value="4" /> After 01:00</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. When do you feel most alert and focused?</legend>
+      <label><input type="radio" name="q3" value="1" required /> Early morning</label>
+      <label><input type="radio" name="q3" value="2" /> Late morning</label>
+      <label><input type="radio" name="q3" value="3" /> Afternoon</label>
+      <label><input type="radio" name="q3" value="4" /> Evening or night</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. How hard is it for you to get up on workdays with an alarm?</legend>
+      <label><input type="radio" name="q4" value="1" required /> Not hard at all</label>
+      <label><input type="radio" name="q4" value="2" /> A little hard</label>
+      <label><input type="radio" name="q4" value="3" /> Very hard</label>
+      <label><input type="radio" name="q4" value="4" /> Almost impossible</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>5. How do you feel in the first hour after waking?</legend>
+      <label><input type="radio" name="q5" value="1" required /> Alert and ready</label>
+      <label><input type="radio" name="q5" value="2" /> Fairly alert after a short while</label>
+      <label><input type="radio" name="q5" value="3" /> Groggy for a long time</label>
+      <label><input type="radio" name="q5" value="4" /> Not properly awake until later</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>6. On weekends, how much later do you usually go to sleep than on workdays?</legend>
+      <label><input type="radio" name="q6" value="1" required /> Not later at all</label>
+      <label><input type="radio" name="q6" value="2" /> Up to one hour later</label>
+      <label><input type="radio" name="q6" value="3" /> One to two hours later</label>
+      <label><input type="radio" name="q6" value="4" /> More than two hours later</label>
+    </fieldset>
+
+    <button type="submit" class="chrono-quiz__submit">See my result</button>
+  </form>
+
+  <div class="chrono-quiz__result" aria-live="polite" hidden></div>
+</section>
+
+<script>
+  const results: Record<'morning' | 'intermediate' | 'evening', { title: string; text: string }> = {
+    morning: {
+      title: 'Morning type',
+      text: 'Your timing leans early. You likely feel sharpest in the morning and get sleepy earlier in the evening. Plan demanding work for the first part of the day and keep evenings calm.',
+    },
+    intermediate: {
+      title: 'Intermediate type',
+      text: 'You sit between the two ends. Many schedules suit you, but weekend shifts in bedtime can create a mild mismatch with weekday routines. Keeping wake times steady helps most.',
+    },
+    evening: {
+      title: 'Evening type',
+      text: 'Your timing leans late. Early obligations may feel hard. Morning daylight, a steady wake time, and less bright light late at night can help your schedule move earlier over time.',
+    },
+  };
+
+  const root = document.querySelector<HTMLElement>('[data-chrono-quiz]');
+  const form = root?.querySelector<HTMLFormElement>('form');
+  const out = root?.querySelector<HTMLElement>('.chrono-quiz__result');
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form || !out) return;
+
+    const data = new FormData(form);
+    let total = 0;
+    let answered = 0;
+    for (let i = 1; i <= 6; i++) {
+      const v = data.get(`q${i}`);
+      if (v) {
+        total += Number(v);
+        answered++;
+      }
+    }
+
+    if (answered < 6) {
+      out.hidden = false;
+      out.textContent = 'Please answer all six questions to see your result.';
+      return;
+    }
+
+    const type: keyof typeof results = total <= 10 ? 'morning' : total <= 17 ? 'intermediate' : 'evening';
+    const r = results[type];
+
+    out.hidden = false;
+    out.innerHTML = `
+      <h2>${r.title}</h2>
+      <p>${r.text}</p>
+      <p>Your score: ${total} out of 24.</p>
+      <p><a href="/guides/morning-lark-or-night-owl-the-science-of-chronotypes/">Read the full guide to morning larks and night owls</a>.</p>
+      <p class="chrono-quiz__note">This is a self-check, not a clinical test. If your sleep timing causes daily problems, talk with a doctor or sleep specialist.</p>
+    `;
+    out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+</script>
+
+<style>
+  
+</style>

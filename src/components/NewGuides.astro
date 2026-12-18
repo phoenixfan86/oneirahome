@@ -1,0 +1,39 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+interface Props {
+  count?: number;
+}
+const { count = 3 } = Astro.props;
+
+const guides = await getCollection(
+  'guides',
+  ({ data }: CollectionEntry<'guides'>) => !data.draft
+);
+
+const latest = [...guides]
+  .sort((a: CollectionEntry<'guides'>, b: CollectionEntry<'guides'>) =>
+    b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+  )
+  .slice(0, count);
+
+const dateFormatter = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+---
+<section class="sidebar-section new-guides">
+  <h2>New guides</h2>
+  <ul class="sidebar-list">
+    {latest.map((entry: CollectionEntry<'guides'>) => (
+      <li class="new-item">
+        <a href={`/guides/${entry.slug}/`}>{entry.data.title}</a>
+        <time class="new-dream-date" datetime={entry.data.pubDate.toISOString().slice(0, 10)}>
+          {dateFormatter.format(entry.data.pubDate)}
+        </time>
+      </li>
+    ))}
+  </ul>
+</section>
