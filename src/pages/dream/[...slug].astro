@@ -125,14 +125,16 @@ schema={faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [articleSchem
 >
 
   <article class="dream-body">
-    <nav aria-label="Breadcrumb">
-      <ul class="breadcrumb">
-        <li><a href="/">Home</a></li>
-        <li><a href={`/categories/${entry.data.category}/`}>{categoryName}</a></li>
-        <li aria-current="page">{entry.data.title}</li>
-      </ul>
-    </nav>
-    <span class="read-time">{readingTime}</span>
+    <div class="dream-top">
+        <nav aria-label="Breadcrumb">
+          <ul class="breadcrumb">
+              <li><a href="/">Home</a></li>
+              <li><a href={`/categories/${entry.data.category}/`}>{categoryName}</a></li>
+              <li aria-current="page"><span>{entry.data.title}</span></li>
+          </ul>
+        </nav>
+      <span class="read-time">{readingTime}</span>
+    </div>
     
     <h1 class="dream-title">{entry.data.h1 ?? entry.data.title}</h1>
     <div class="more-opt">

@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ListenButton from '../../components/ListenButton.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { getReadingTime } from '../../lib/readingTime';
 import type { GetStaticPaths } from 'astro';
 import AdsSlots from '../../components/AdsSlots.astro';
 import NativeBanner from '../../components/NativeBanner.astro';
@@ -67,6 +68,8 @@ const faqSchema = entry.data.faq.length > 0 ? {
 const schemaList = faqSchema
   ? [articleSchema, breadcrumbSchema, faqSchema]
   : [articleSchema, breadcrumbSchema];
+
+  const readingTime = getReadingTime(entry.body)
 ---
 <BaseLayout
   title={entry.data.title}
@@ -76,6 +79,16 @@ const schemaList = faqSchema
   tocItems={tocItems}
 >
   <article>
+    <div class="dream-top">
+        <nav aria-label="Breadcrumb">
+          <ul class="breadcrumb">
+              <li><a href="/">Home</a></li>
+              <li><a href={`/guides/`}>Guides</a></li>
+              <li aria-current="page"><span>{entry.data.title}</span></li>
+          </ul>
+        </nav>
+      <span class="read-time">{readingTime}</span>
+    </div>
     <h1>{entry.data.h1 ?? entry.data.title}</h1>
     <ShareButtons url={canonicalUrl} title={entry.data.title} />
     <Fragment slot="head">

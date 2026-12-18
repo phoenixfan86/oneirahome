@@ -110,11 +110,12 @@ th {
 .dream-body {
 	position: relative;
 }
-
+.dream-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
 .breadcrumb {
-	position: absolute;
-	top: 0;
-	left: 0;
 	display: flex;
 	margin: 5px 0;
 	padding-left: 0;
@@ -123,23 +124,31 @@ th {
 	list-style: none;
 }
 .breadcrumb li {
+	position: relative;
 	margin-left: 10px;
-	padding-left: 3px;
+	background: none;
+	border: none;
 }
 .breadcrumb li::marker {
+	content: none;
+}
+.breadcrumb li::before {
+	position: absolute;
+	top: 50%;
+	left: -10px;
+	transform: translateY(-50%);
 	content: '🌒';
+	margin-right: 6px;
 }
 
 .read-time {
-	position: absolute;
-	top: 0;
-	right: 0;
+	font-size: 10px;
 }
 
 .container {
 	max-width: 750px;
 	margin: 0 auto;
-	padding: 1rem 1.5rem;
+	padding: 0.5rem 1.5rem;
 	border-radius: var(--radius-sm);
 	box-shadow: 0 0 6px var(--color-accent);
 	background: var(--container-bg);
@@ -402,7 +411,7 @@ th {
 	font-size: 0.7rem;
 }
 article {
-	padding: 2.5rem 0 4rem;
+	padding: 0.2rem 0 4rem;
 }
 
 article h2 {
@@ -703,6 +712,7 @@ article li {
 }
 .dream-title {
 	color: var(--color-accent);
+	font-size: 1.7em;
 }
 
 .share-buttons {
@@ -1165,11 +1175,22 @@ article li {
 		transform: translateX(5px);
 	}
 	.breadcrumb li {
-		font-size: 10px;
-		margin: 10px 0;
-		padding-left: 0;
+		margin: 5px 0 5px 5px;
+		padding-left: 8px;
 		background: none;
 		border: none;
+	}
+	.breadcrumb li:last-child {
+		white-space: nowrap;
+	}
+
+	.breadcrumb li:last-child span {
+		display: inline-block;
+		max-width: 120px;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+		vertical-align: middle;
 	}
 	article h2 {
 		font-size: 1.2rem;
