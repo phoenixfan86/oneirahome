@@ -6,7 +6,7 @@ import StarField from '../components/StarField.astro';
 import QuickJournalButton from '../components/QuickJournalButton.astro';
 import  TableOfContents  from '../components/TableOfContents.astro';
 import '../styles/global.css';
-import { getDreamCount } from '../lib/dreamCount';
+import { getDreamCount, getGuideCount } from '../lib/dreamCount';
 
 interface Props {
   robots?: string;
@@ -55,6 +55,7 @@ const organizationSchema = {
 };
 
 const totalDreams = await getDreamCount();
+const totalGuides = await getGuideCount();
 ---
 <!doctype html>
 <html lang="en">
@@ -144,9 +145,6 @@ const totalDreams = await getDreamCount();
     <Analytics />
     <!-- ads -->
      <slot name="head" />
-    <!-- <script is:inline>
-       (function(s){s.dataset.zone='12505214',s.src='https://5gvci.com/act/files/tag.min.js?z=12505214'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))
-       </script> -->
   </head>
   <body>
   <StarField />
@@ -274,7 +272,7 @@ const totalDreams = await getDreamCount();
       </div>
       <div class="container">
         <p>© {new Date().getFullYear()} Oneira Home. Interpretations are for reflection, not medical or psychological advice.</p>
-        <span>{totalDreams} dream meanings and counting</span>
+        <span>{totalDreams} dream meanings and {totalGuides} dream guides and counting </span>
       </div>
       
     </footer>

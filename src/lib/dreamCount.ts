@@ -7,3 +7,11 @@ export async function getDreamCount(): Promise<number>{
 );
 return allDreams.length;
 }
+
+export async function getGuideCount(): Promise<number>{
+  const allGuides = await getCollection(
+  'guides',
+  ({ data }: CollectionEntry<'guides'>) => !data.draft
+);
+return allGuides.length;
+}
