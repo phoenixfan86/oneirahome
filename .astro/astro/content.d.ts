@@ -1081,6 +1081,13 @@ declare module 'astro:content' {
   collection: "guides";
   data: InferEntrySchema<"guides">
 } & { render(): Render[".md"] };
+"recurring-dreams.md": {
+	id: "recurring-dreams.md";
+  slug: "recurring-dreams";
+  body: string;
+  collection: "guides";
+  data: InferEntrySchema<"guides">
+} & { render(): Render[".md"] };
 "sleep-debt-and-can-you-actually-catch-up-on-sleep.md": {
 	id: "sleep-debt-and-can-you-actually-catch-up-on-sleep.md";
   slug: "sleep-debt-and-can-you-actually-catch-up-on-sleep";

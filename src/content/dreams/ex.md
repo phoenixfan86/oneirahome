@@ -75,6 +75,7 @@ Dreams that include an ex's family, such as their parents or siblings, often ref
 ### Recurring Dreams About an Ex
 
 A dream about an ex that keeps coming back usually signals an ongoing emotional theme rather than a single event. Look for what has stayed unresolved: a conversation you never had, a feeling you never named, or a situation at present that feels like a repeat of the old one.
+For a broader look at why some dreams repeat, see our [recurring dreams guide](/guides/recurring-dreams/).
 
 ## Psychological and Spiritual Perspectives
 
