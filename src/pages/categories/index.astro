@@ -12,10 +12,6 @@ const categoryCounts = allDreams.reduce((acc: Record<string, number>, entry: Col
   return acc;
 }, {} as Record<string, number>);
 
-// const categories = Object.entries(categoryCounts).sort(
-//   (a, b) => b[1] - a[1]
-// ) as [string, number][];
-
 const categories = Object.entries(categoryCounts)
   .filter(([, n]) => n >= 3)
   .sort((a, b) => b[1] - a[1]) as [string, number][];
