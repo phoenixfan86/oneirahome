@@ -1,0 +1,47 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  vertical?: boolean;
+}
+
+const { id, title, vertical = false } = Astro.props;
+---
+
+<section class="yt-block" aria-label="Video">
+  <h2>Watch: {title}</h2>
+  <div class:list={['yt-facade', vertical && 'yt-facade--vertical']} data-yt-id={id}>
+    <button type="button" class="yt-play" aria-label={`Play video: ${title}`}>
+      <img
+        src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+        alt=""
+        width="480"
+        height="360"
+        loading="lazy"
+        decoding="async"
+      />
+      <span class="yt-icon" aria-hidden="true">▶</span>
+    </button>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.yt-facade').forEach((facade) => {
+    const btn = facade.querySelector<HTMLButtonElement>('button');
+    btn?.addEventListener('click', () => {
+      const id = facade.dataset.ytId;
+      if (!id) return;
+
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+      iframe.allow =
+        'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen = true;
+      iframe.title = 'YouTube video player';
+      facade.replaceChildren(iframe);
+
+      // Подія для GA4, якщо gtag уже завантажився
+      (window as any).gtag?.('event', 'youtube_play', { video_id: id });
+    });
+  });
+</script>

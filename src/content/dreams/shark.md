@@ -54,3 +54,5 @@ To really get what this dream is telling you, take some time with these:
 - What fears or suppressed emotions are swimming just beneath the surface of your awareness right now?
 - Is there a person or situation in your life that feels relentless, draining, or just plain dominant?
 - How can you tap into your own strength and set boundaries so you don't get pulled under?
+
+<!-- https://youtube.com/shorts/P0oudQj_08U -->

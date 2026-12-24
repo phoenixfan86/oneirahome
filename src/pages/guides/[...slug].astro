@@ -7,6 +7,8 @@ import { getReadingTime } from '../../lib/readingTime';
 import type { GetStaticPaths } from 'astro';
 import AdsSlots from '../../components/AdsSlots.astro';
 import NativeBanner from '../../components/NativeBanner.astro';
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
+import { extractYoutubeId, isYoutubeShort } from '../../lib/youtube';
 
 export const getStaticPaths = (async () => {
   const guides = await getCollection(
@@ -70,6 +72,10 @@ const schemaList = faqSchema
   : [articleSchema, breadcrumbSchema];
 
   const readingTime = getReadingTime(entry.body)
+
+const body = entry.body ?? '';
+const youtubeId = extractYoutubeId(body);
+const youtubeVertical = isYoutubeShort(body);
 ---
 <BaseLayout
   title={entry.data.title}
@@ -119,6 +125,11 @@ const schemaList = faqSchema
         ))}
       </section>
     )}
+
+    {youtubeId && (
+          <YoutubeEmbed id={youtubeId} title={entry.data.title} vertical={youtubeVertical} />
+    )}
+
     <!-- <NativeBanner
   id="container-badbc2f25ef9e46884e11bd01fb3b054"
   src="https://bauval.org/21/badbc2f25ef9e46884e11bd01fb3b054"

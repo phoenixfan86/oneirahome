@@ -9,6 +9,8 @@ import ShareButtons from '../../components/ShareButtons.astro';
 import ListenButton from '../../components/ListenButton.astro';
 import AdsSlots from '../../components/AdsSlots.astro';
 import NativeBanner from '../../components/NativeBanner.astro';
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
+import { extractYoutubeId, isYoutubeShort } from '../../lib/youtube';
 
 
 export const getStaticPaths = (async () => {
@@ -115,6 +117,10 @@ const hasRealUpdate =
 const updatedLabel = hasRealUpdate
   ? dateFormatter.format(entry.data.updatedDate!)
   : null;
+
+const body = entry.body ?? '';
+const youtubeId = extractYoutubeId(body);
+const youtubeVertical = isYoutubeShort(body);
 ---
 <BaseLayout 
 title={entry.data.title} 
@@ -191,6 +197,10 @@ schema={faqSchema ? [articleSchema, breadcrumbSchema, faqSchema] : [articleSchem
           </details>
         ))}
       </section>
+    )}
+
+    {youtubeId && (
+      <YoutubeEmbed id={youtubeId} title={entry.data.title} vertical={youtubeVertical} />
     )}
     
     <RelatedDreams 

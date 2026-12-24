@@ -125,3 +125,5 @@ Recurring dreams are not a mental health diagnosis in themselves. Speak with a d
 - Gauchat, A., Séguin, J. R., McSween-Cadieux, E., & Zadra, A. (2015). The content of recurrent dreams in young adolescents. *Consciousness and Cognition, 37*, 103-111. 
 - Picard-Deland, C., & Nielsen, T. (2019). The science of recurring dreams. *The Conversation* (republished under Creative Commons).
 - Frontiers in Psychology (2018). Dreams of teeth falling out: An empirical investigation of physiological and psychological correlates.
+
+<!-- https://youtube.com/shorts/DMmoOveFlYk -->

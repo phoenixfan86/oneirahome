@@ -88,3 +88,5 @@ Lucid dreaming tends to develop gradually, and results vary a lot. If you do not
 - Dresler, M., et al. (2012). Neural correlates of dream lucidity obtained from contrasting lucid versus non-lucid REM sleep: a combined EEG/fMRI case study. *Sleep, 35*(7), 1017–1020.
 - Domhoff, G. W. (2003). *The scientific study of dreams: Neural networks, cognitive development, and content.* American Psychological Association. Online: dreams.ucsc.edu.
 - van Eeden, F. (1913). A study of dreams. *Proceedings of the Society for Psychical Research, 26*, 431–461.
+
+<!-- https://youtube.com/shorts/9yE3brfBNCg -->

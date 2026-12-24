@@ -104,3 +104,5 @@ Some spiritual traditions read a house fire as a warning, a call to purification
 - Domhoff, G. W. (2003). *The scientific study of dreams: Neural networks, cognitive development, and content.* American Psychological Association. Online: dreams.ucsc.edu.
 - Revonsuo, A. (2000). The reinterpretation of dreams: An evolutionary hypothesis of the function of dreaming. *Behavioral and Brain Sciences, 23*(6), 877-901.
 - Schredl, M., & Hofmann, F. (2003). Continuity between waking activities and dream activities. *Consciousness and Cognition, 12*(2), 298-308.
+
+<!-- https://youtube.com/shorts/Pr2knJ6Zo8E -->

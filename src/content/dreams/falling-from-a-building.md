@@ -107,3 +107,5 @@ Interpreters working in the tradition of Sigmund Freud and Carl Jung have read f
 
 - Domhoff, G. W. (2003). *The scientific study of dreams: Neural networks, cognitive development, and content.* American Psychological Association. Available online at dreams.ucsc.edu.
 - Domhoff, G. W. (2000). Methods and measures for the study of dream content. In M. Kryger, T. Roth, & W. Dement (Eds.), *Principles and Practice of Sleep Medicine*, Vol. 3 (pp. 463-471). Available online at dreams.ucsc.edu.
+
+<!-- https://youtube.com/shorts/94LYyaHDYls -->
