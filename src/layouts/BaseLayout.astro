@@ -143,7 +143,6 @@ const totalGuides = await getGuideCount();
 
 
     <Analytics />
-    <!-- ads -->
      <slot name="head" />
   </head>
   <body>
@@ -277,5 +276,13 @@ const totalGuides = await getGuideCount();
       
     </footer>
      <QuickJournalButton />
+     <!-- ADS SocialBar -->
+     {!import.meta.env.DEV && Astro.url.hostname === 'oneirahome.com' && (
+      <script 
+        is:inline 
+        data-cfasync="false" 
+        src="https://bauval.org/14/546ca172573647ab3f40c4d22b0f7a84">
+      </script>
+      )}
   </body>
 </html>
